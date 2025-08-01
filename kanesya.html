@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend Day, Sayang</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@300;400;600&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 2;
+        }
+        h1 {
+            font-family: 'Parisienne', cursive;
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .message-box {
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-height: 70vh;
+            overflow-y: auto;
+            color: #333;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            position: relative;
+        }
+        .message-box p {
+            margin-bottom: 20px;
+        }
+        .signature {
+            font-family: 'Parisienne', cursive;
+            font-size: 2rem;
+            text-align: right;
+            margin-top: 30px;
+            color: #ff6b8b;
+        }
+        .hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: rgba(255, 182, 193, 0.8);
+            transform: rotate(45deg);
+            animation: float 6s ease-in-out infinite;
+        }
+        .heart:before,
+        .heart:after {
+            content: '';
+            width: 20px;
+            height: 20px;
+            background-color: rgba(255, 182, 193, 0.8);
+            border-radius: 50%;
+            position: absolute;
+        }
+        .heart:before {
+            top: -10px;
+            left: 0;
+        }
+        .heart:after {
+            top: 0;
+            left: -10px;
+        }
+        @keyframes float {
+            0% {
+                transform: rotate(45deg) translateY(0) scale(1);
+                opacity: 0;
+            }
+            50% {
+                opacity: 0.8;
+            }
+            100% {
+                transform: rotate(45deg) translateY(-500px) scale(0.5);
+                opacity: 0;
+            }
+        }
+        .message-box::-webkit-scrollbar {
+            width: 8px;
+        }
+        .message-box::-webkit-scrollbar-track {
+            background: rgba(255,255,255,0.3);
+            border-radius: 10px;
+        }
+        .message-box::-webkit-scrollbar-thumb {
+            background-color: #ff6b8b;
+            border-radius: 10px;
+        }
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.3rem;
+            }
+            .container {
+                padding: 20px 15px;
+            }
+            .message-box {
+                padding: 20px;
+                max-height: 75vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <audio autoplay loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="hearts" id="hearts"></div>
+
+    <div class="container">
+        <h1>Happy Girlfriend Day, Kanesya 💖</h1>
+
+        <div class="message-box">
+            <p>Untuk Kanesya tersayang,</p>
+            <p>Happy girlfriend day, sayang! 💗</p>
+            <p>Terima kasih sudah nemenin aku sejauh ini, terima kasih selalu ada di saat aku butuh sandaran. Intinya aku bahagia banget bisa sama kamu. Jika aku boleh egois, aku mau sama kamu terus.</p>
+            <p>Tapii aku juga sadar, suatu saat cepat atau lambat pasti kita dipisahkan oleh takdir. Saat waktu itu tiba aku tidak akan mencegahmu atau menahanmu. Aku akan senyum melepasmu sambil berkata: "Hai cantiknya, selamat ya sudah menemukan kebahagiaan barumu. Aku harap kamu bahagia, terima kasih."</p>
+            <p>Buat waktunya, I really love you. Tapi jika perpisahan kita nanti tidak ada kata selamat tinggal atau kata perpisahan, aku mau kamu baca pesan ku ini lagi ya, cantikku.</p>
+            <p>Aku sudah berikan salam perpisahan ku buat kamu. Kita memulainya dengan baik, mengakhirinya juga harus baik, oke?</p>
+            <p>Sayang, percaya deh, nanti kamu bakal ketemu sama orang yang jauh lebih baik dari aku, yang bisa bahagiain kamu, yang bisa kamu genggam tangannya, yang bisa kamu peluk saat kamu butuh pelukan, dan bisa jadi sandaran di saat kamu butuh sandaran.</p>
+            <p>Tidak seperti aku yang cuma bisa nemenin lewat ketikan doang. Apapun yang terjadi, cepat atau lambat, aku harap yang terbaik buat kamu.</p>
+            <p>I love you more. Thanks for everything. 🤍🤗🤍</p>
+            <div class="signature">♥ Dari Acong untuk Kanesya</div>
+        </div>
+    </div>
+
+    <script>
+        function createHearts() {
+            const heartsContainer = document.getElementById('hearts');
+            for (let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.classList.add('heart');
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.top = Math.random() * 100 + 'vh';
+                    const size = Math.random() * 20 + 10;
+                    heart.style.width = size + 'px';
+                    heart.style.height = size + 'px';
+                    heart.style.animationDuration = Math.random() * 5 + 3 + 's';
+                    heartsContainer.appendChild(heart);
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 9000);
+                }, i * 300);
+            }
+        }
+
+        createHearts();
+        setInterval(createHearts, 3000);
+
+        document.addEventListener('click', function(e) {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.style.left = e.clientX - 10 + 'px';
+            heart.style.top = e.clientY - 10 + 'px';
+            document.querySelector('.hearts').appendChild(heart);
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
